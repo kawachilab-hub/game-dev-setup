@@ -1,0 +1,14 @@
+{
+  "name": "game-dev-setup",
+  "displayName": "Game Dev GitHub Setup",
+  "version": "1.0.0",
+  "description": "Windows 環境で管理者権限なしに Git (MinGit) と GitHub CLI を導入し、Chrome 認証とゲーム開発向け Git 設定・リポジトリ作成を自動化するスキル集。",
+  "author": "kawachilab-hub",
+  "repository": "https://github.com/kawachilab-hub/game-dev-setup",
+  "homepage": "https://github.com/kawachilab-hub/game-dev-setup",
+  "suggestedPrompts": [
+    "このPCに Git と GitHub CLI を導入して初期設定して",
+    "新しい Web ゲーム用の GitHub リポジトリを WORKSPACE に作って",
+    "現在の Git と GitHub の認証・設定状態を確認して"
+  ]
+}
